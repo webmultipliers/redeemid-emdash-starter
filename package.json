@@ -1,6 +1,6 @@
 {
 	"name": "redeemid-emdash-starter",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"private": true,
 	"type": "module",
 	"description": "An EmDash site on Cloudflare with Shopify commerce: a shop, a cart, Shopify checkout, store sign-in and members-only content.",
@@ -46,11 +46,11 @@
 	"dependencies": {
 		"@astrojs/cloudflare": "^14.4.7",
 		"@astrojs/react": "^7.1.8",
-		"@emdash-cms/auth": "^1.6.0",
-		"@emdash-cms/cloudflare": "^1.6.0",
-		"@redeemid/emdash": "^0.0.40",
+		"@emdash-cms/auth": "^1.7.0",
+		"@emdash-cms/cloudflare": "^1.7.0",
+		"@redeemid/emdash": "^0.0.42",
 		"astro": "^7.4.11",
-		"emdash": "^1.6.0",
+		"emdash": "^1.7.0",
 		"react": "19.2.4",
 		"react-dom": "19.2.4"
 	},
