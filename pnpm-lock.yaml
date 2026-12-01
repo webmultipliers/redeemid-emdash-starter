@@ -21,8 +21,8 @@ importers:
         specifier: ^1.7.0
         version: 1.7.0(55403e2b0c0c296fdc4bf52d9909c530)
       '@redeemid/emdash':
-        specifier: ^0.0.41
-        version: 0.0.41(11932573c31c0999c1c73af4eaa2a9bf)
+        specifier: ^0.0.42
+        version: 0.0.42(11932573c31c0999c1c73af4eaa2a9bf)
       astro:
         specifier: ^7.4.11
         version: 7.4.11(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1)
@@ -1185,15 +1185,15 @@ packages:
     resolution: {integrity: sha512-djfIGU9n6DRrunlvj2nIDAp17URo/nA4jSXGvf+Gupx8NLLy9fmJBZ3GL8yhqn9lSVc+cKCharjOa3aOBnWbRw==}
     engines: {node: '>=20.19 <22 || >=22.12'}
 
-  '@redeemid/emdash@0.0.41':
-    resolution: {integrity: sha512-/AQtgFXJ02KeZ155dTx7ICaTXvJ8Q1u4pLsxIFEe8QANKzJWnrbw19zCm2AdblpQdAVYPLvV25FaL9S+4T8r+g==}
+  '@redeemid/emdash@0.0.42':
+    resolution: {integrity: sha512-nGvB7WDX/6JNtTtwTbCmCruZLIvOw7xdMQoLZIn8xbTm+56YNJne4vySupernEfE0NEFO1FVwOn1cGG3jUPvZA==}
     hasBin: true
     peerDependencies:
       '@cloudflare/kumo': 2.19.0
       '@emdash-cms/auth': '>=1.1.0'
-      '@emdash-cms/blocks': '>=1.6.0'
+      '@emdash-cms/blocks': '>=1.7.0'
       astro: '>=6'
-      emdash: '>=1.6.0'
+      emdash: '>=1.7.0'
       react: '>=19'
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
@@ -4887,7 +4887,7 @@ snapshots:
 
   '@portabletext/types@4.0.2': {}
 
-  '@redeemid/emdash@0.0.41(11932573c31c0999c1c73af4eaa2a9bf)':
+  '@redeemid/emdash@0.0.42(11932573c31c0999c1c73af4eaa2a9bf)':
     dependencies:
       '@cloudflare/kumo': 2.19.0(@date-fns/tz@1.5.0)(@phosphor-icons/react@2.1.10(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(@types/react@19.3.0)(date-fns@4.4.0)(echarts@6.1.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(zod@4.6.7)
       '@emdash-cms/auth': 1.7.0(astro@7.4.11(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))(kysely@0.29.9)
